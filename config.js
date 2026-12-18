@@ -15,7 +15,7 @@ window.SHOP = {
 
   // رابط جدول جوجل شيت بعد نشره بصيغة CSV (الشرح في ملف README.md)
   // لو فاضي، الموقع بيعرض المنتجات اللي في ملف products.js
-  sheetCsvUrl: "",
+  sheetCsvUrl: "https://docs.google.com/spreadsheets/d/1hLPxHwIXUbiiBCAvM3D9pLBOG6BJIwNQgqUdnVOXnhw/gviz/tq?tqx=out:csv&headers=1",
 
   // خليه true طول ما البيانات أمثلة، وحوّله false لما تحط بياناتك
   sample: true
