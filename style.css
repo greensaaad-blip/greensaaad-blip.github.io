@@ -1,0 +1,127 @@
+/* طباعة شكاير السماد: أزرق وأحمر على أبيض منسوج */
+:root{
+  color-scheme:light dark;
+  --blue:#1d3f99;
+  --red:#d2232a;
+  --wa:#1e8a45;
+  --sack:light-dark(#f6f5f0,#0d1430);
+  --thread:light-dark(#e7e4d9,#18214a);
+  --paper:light-dark(#ffffff,#131c40);
+  --ink:light-dark(#141c38,#eef0f7);
+  --soft:light-dark(#545d78,#aab2cf);
+  --print:light-dark(#1d3f99,#9db3ff);
+  --line:light-dark(#c9cfe3,#2b376b);
+  --disp:"Lalezar",system-ui,sans-serif;
+  --text:"Readex Pro","Segoe UI",Tahoma,sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;color:var(--ink);font:16px/1.7 var(--text);overflow-x:clip;
+  background:var(--sack);
+  background-image:repeating-linear-gradient(0deg,var(--thread) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,var(--thread) 0 1px,transparent 1px 5px)}
+a{color:inherit}
+h1,h2,h3,.brand,.big,.btn,.order,.price b,.stamp{font-family:var(--disp);font-weight:400}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* أزرار مستطيلة زي الختم */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:4px 26px 0;font-size:22px;
+  background:var(--blue);color:#fff;text-decoration:none;border:3px solid var(--blue)}
+.btn.line{background:transparent;color:var(--print);border-color:currentColor}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+/* الشريط الأزرق فوق */
+.strip{background:var(--blue);color:#fff}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px}
+.brand{font-size:26px;line-height:1;padding-top:6px}
+.tel{text-decoration:none;font-weight:500;letter-spacing:.04em;min-height:44px;display:inline-flex;align-items:center}
+
+/* الواجهة: كلام كبير وشكارة */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(20px,4vw,56px);align-items:center;
+  padding-block:clamp(28px,5vw,64px)}
+h1{margin:0;font-size:clamp(46px,8.4vw,112px);line-height:1;color:var(--print)}
+h1 span{display:block}
+h1 .r{color:var(--red)}
+.pitch p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:22px 0 26px;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.sack{margin:0;position:relative;max-width:420px;justify-self:center;width:100%}
+.sack svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 18px #1d3f9926);transform:rotate(-3deg)}
+.stamp{position:absolute;inset-inline-end:-6%;top:-2%;width:7.2em;aspect-ratio:1;display:grid;place-items:center;text-align:center;
+  font-size:clamp(15px,1.6vw,19px);line-height:1.15;color:var(--red);border:4px double var(--red);border-radius:50%;
+  transform:rotate(14deg);background:light-dark(#fff8,#0d143080);padding-top:4px}
+@media(max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .sack{max-width:250px;order:-1}
+}
+
+/* البحث والأقسام */
+.tools{position:sticky;top:0;z-index:5;background:var(--paper);border-block:3px solid var(--blue)}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:stretch;padding-block:10px}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:8px;border-bottom:2px solid var(--line)}
+.search:focus-within{border-color:var(--blue)}
+.search svg{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2.4;stroke-linecap:round;flex:none}
+.search input{flex:1;border:0;background:none;font:16px var(--text);color:var(--ink);min-height:44px;outline:none}
+.cats{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:0 1 auto}
+.cats button{--c:var(--blue);flex:none;min-height:44px;padding:0 14px;border:0;border-bottom:5px solid transparent;background:none;
+  color:var(--ink);font:500 16px var(--text);cursor:pointer}
+.cats button:hover{border-bottom-color:var(--line)}
+.cats button[aria-pressed=true]{border-bottom-color:var(--c);color:var(--c);font-weight:600}
+:root[data-theme=dark] .cats button[aria-pressed=true],.cats button[aria-pressed=true]{color:light-dark(var(--c),#fff)}
+
+/* لوحة الأسعار */
+.meta{color:var(--soft);font-size:15px;margin:22px 0 4px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.note{padding:0 10px;border:1px dashed var(--red);color:var(--red)}
+.group{margin-top:clamp(20px,3vw,36px);background:var(--paper);border-top:8px solid var(--c);box-shadow:0 1px 0 var(--line)}
+.group h2{margin:0;padding:16px 20px 8px;font-size:clamp(36px,5vw,56px);line-height:1;color:light-dark(var(--c),#fff);display:flex;align-items:baseline;gap:14px}
+.group h2 small{font:500 15px var(--text);color:var(--soft)}
+.rows{list-style:none;margin:0;padding:0 20px 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));column-gap:48px}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:4px 16px;align-items:center;padding-block:14px;
+  border-bottom:2px dashed var(--line)}
+.ic{width:52px;height:52px;background:var(--c);display:grid;place-items:center;overflow:hidden}
+.ic svg{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ic img{width:100%;height:100%;object-fit:cover}
+.txt h3{margin:0;font:600 17px/1.35 var(--text)}
+.txt p{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--soft)}
+.price{text-align:end;white-space:nowrap}
+.price b{display:block;font-size:34px;line-height:1;color:var(--print);padding-top:4px}
+.price span{font-size:13px;color:var(--soft)}
+.order{display:inline-flex;align-items:center;justify-content:center;min-width:76px;min-height:48px;padding:4px 14px 0;font-size:21px;
+  background:var(--wa);color:#fff;text-decoration:none;border:3px solid var(--wa)}
+.order:hover{background:transparent;color:var(--wa)}
+.order.off{background:transparent;color:var(--red);border:3px double var(--red);transform:rotate(-6deg)}
+.out .price b{text-decoration:line-through 3px var(--red);opacity:.55}
+.out .ic{filter:grayscale(1);opacity:.5}
+@media(max-width:560px){
+  .rows{padding-inline:14px}
+  .group h2{padding-inline:14px}
+  .item{grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"ic txt txt" "ic price act"}
+  .ic{grid-area:ic;width:44px;height:44px;align-self:start}
+  .txt{grid-area:txt}
+  .price{grid-area:price;text-align:start}
+  .price b{font-size:28px;display:inline;margin-inline-end:6px}
+  .order{grid-area:act}
+}
+
+.empty{text-align:center;padding:40px 16px;color:var(--soft)}
+.empty button{font:600 16px var(--text);min-height:44px;padding:0 20px;border:2px solid var(--blue);background:var(--paper);color:var(--ink);cursor:pointer}
+
+/* شريط طريقة الطلب */
+.how{background:var(--red);color:#fff;margin-top:clamp(40px,6vw,72px)}
+.how p{margin:0;padding-block:clamp(24px,4vw,40px);font-size:clamp(19px,2.2vw,26px);line-height:1.6;max-width:42em}
+.how b{font-family:var(--disp);font-weight:400;font-size:1.25em}
+
+/* الفوتر */
+.foot{background:var(--blue);color:#e3e8f8;padding-block:clamp(28px,5vw,48px) 20px}
+.big{display:block;color:#fff;font-size:clamp(40px,7.5vw,96px);line-height:1.05;margin-bottom:24px}
+.cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.foot h3{margin:0 0 4px;font-size:22px;color:#fff}
+.foot p{margin:0 0 10px}
+.foot #phone{font-size:20px;text-decoration:none}
+.foot .btn{background:var(--wa);border-color:var(--wa)}
+.foot .btn:hover{background:#fff;color:var(--wa);border-color:#fff}
+.copy{font-size:14px;opacity:.7;margin:28px 0 0}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

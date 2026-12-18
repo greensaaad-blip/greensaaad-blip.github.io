@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأندلس الخضراء للزراعة | تقاوي وأسمدة وعدة زراعة</title>
+<meta name="claude:search" content="موقع محل مستلزمات زراعية بالعربي بشكل طباعة شكاير السماد والتقاوي: أزرق وأحمر على أبيض منسوج. لوحة أسعار للبذور والشتلات والأسمدة والمبيدات والأدوات، بحث وأقسام، والطلب برسالة واتساب جاهزة.">
+<meta name="description" content="تقاوي وشتلات وأسمدة ومبيدات وعدة زراعة بأسعار واضحة، والطلب على واتساب.">
+<meta name="theme-color" content="#1d3f99">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="strip">
+  <div class="wrap">
+    <strong class="brand" id="shop-name">الأندلس الخضراء للزراعة</strong>
+    <a class="tel" id="phone-top" dir="ltr" href="#"></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="pitch">
+      <h1><span>تقاوي وشتلات</span><span class="r">أسمدة ومبيدات</span><span>وعِدّة الأرض</span></h1>
+      <p id="tagline"></p>
+      <div class="ctas">
+        <a class="btn" href="#board">شوف الأسعار</a>
+        <a class="btn line wa-main" href="#" target="_blank" rel="noopener">اطلب على واتساب</a>
+      </div>
+    </div>
+    <figure class="sack" aria-hidden="true">
+      <svg viewBox="0 0 360 440">
+        <defs>
+          <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+            <rect width="6" height="6" fill="#fbfaf6"/><path d="M0 3h6M3 0v6" stroke="#e6e3d8" stroke-width="1.2"/>
+          </pattern>
+        </defs>
+        <path d="M58 46 Q180 30 302 46 L312 80 Q330 240 318 404 Q180 424 42 404 Q30 240 48 80Z" fill="url(#weave)" stroke="#d6d2c4" stroke-width="2"/>
+        <path d="M60 62 Q180 48 300 62" stroke="#1d3f99" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+        <path d="M58 46 Q180 30 302 46 L300 40 Q180 22 60 40Z" fill="#e9e6da"/>
+        <rect x="70" y="96" width="220" height="168" fill="#1d3f99"/>
+        <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+          <path d="M180 246 V128"/>
+          <path d="M180 150 c-22 -6 -30 -20 -30 -30 c18 2 30 14 30 30z M180 150 c22 -6 30 -20 30 -30 c-18 2 -30 14 -30 30z"/>
+          <path d="M180 182 c-24 -6 -34 -22 -34 -34 c20 2 34 16 34 34z M180 182 c24 -6 34 -22 34 -34 c-20 2 -34 16 -34 34z"/>
+          <path d="M180 214 c-26 -6 -38 -24 -38 -36 c22 2 38 18 38 36z M180 214 c26 -6 38 -24 38 -36 c-22 2 -38 18 -38 36z"/>
+        </g>
+        <text id="sack-name" x="180" y="312" text-anchor="middle" font-family="Lalezar" font-size="36" fill="#1d3f99">الأندلس الخضراء</text>
+        <rect x="70" y="332" width="220" height="40" fill="#d2232a"/>
+        <text x="180" y="361" text-anchor="middle" font-family="Lalezar" font-size="24" fill="#fff">تقاوي وأسمدة</text>
+      </svg>
+      <span class="stamp">الدفع<br>عند الاستلام</span>
+    </figure>
+  </div>
+</section>
+
+<nav class="tools" aria-label="البحث والأقسام">
+  <div class="wrap">
+    <label class="search">
+      <span class="sr">ابحث عن صنف</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="ابحث: طماطم، يوريا، مقص…" autocomplete="off">
+    </label>
+    <div class="cats" id="cats" role="group" aria-label="الأقسام"></div>
+  </div>
+</nav>
+
+<main id="board" class="board">
+  <div class="wrap">
+    <p class="meta"><span id="count"></span><span id="sample-note" class="note">الأصناف والأسعار دي أمثلة لحد ما تتحط بيانات المحل.</span></p>
+    <div id="list"></div>
+    <div class="empty" id="empty" hidden>
+      <p>مفيش صنف بالاسم ده. جرّب كلمة تانية، أو ابعتلنا على واتساب ونشوفهولك.</p>
+      <button type="button" id="clear">اعرض كل الأصناف</button>
+    </div>
+  </div>
+</main>
+
+<section class="how">
+  <div class="wrap">
+    <p>دوس «اطلب» جنب الصنف، واكتب الكمية في واتساب، ونتفق على الاستلام من المحل أو التوصيل. <b>الدفع عند الاستلام.</b></p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <strong class="big" id="foot-name"></strong>
+    <div class="cols">
+      <div><h3>العنوان</h3><p id="address"></p><a id="map" href="#" target="_blank" rel="noopener">افتح المكان على الخريطة</a></div>
+      <div><h3>مواعيد الشغل</h3><p id="hours"></p></div>
+      <div><h3>تليفون وواتساب</h3><p><a id="phone" dir="ltr" href="#"></a></p><a class="btn wa-main" href="#" target="_blank" rel="noopener">ابعت على واتساب</a></div>
+    </div>
+    <p class="copy">© <span id="year"></span></p>
+  </div>
+</footer>
+
+<!-- رسومات الأقسام: طباعة بلون واحد -->
+<template id="i-seed"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40V18M24 26c-7-1-10-6-10-10 6 0 10 4 10 10zm0-4c7-1 10-6 10-10-6 0-10 4-10 10z"/><path d="M14 42c3-3 7-3 10 0 3-3 7-3 10 0"/></svg></template>
+<template id="i-pot"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 26V12M24 20c-6-1-9-5-9-9 5 0 9 4 9 9zm0-3c6-1 9-5 9-9-5 0-9 4-9 9z"/><path d="M13 26h22l-3 15H16z"/></svg></template>
+<template id="i-sack"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 10c5-2 11-2 16 0l-2 5c5 6 6 16 4 25-7 2-13 2-20 0-2-9-1-19 4-25z"/><path d="M18 15h12M20 28h8"/></svg></template>
+<template id="i-spray"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="15" y="18" width="16" height="23" rx="3"/><path d="M20 18v-5h6v5M23 13V9h10M37 7v2M40 10h-2M37 13v-1"/></svg></template>
+<template id="i-drop"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 16c12-4 24-4 36 0"/><path d="M15 23c-2 4-2 6 0 7 2-1 2-3 0-7zM24 22c-2 4-2 6 0 7 2-1 2-3 0-7zM33 23c-2 4-2 6 0 7 2-1 2-3 0-7z"/><path d="M8 40c10-3 22-3 32 0"/></svg></template>
+<template id="i-tool"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8l14 20M22 30l8-4 10 12-6 4z"/><path d="M30 8l-6 10M36 10l-8 8"/></svg></template>
+<template id="i-leaf"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 40C8 22 20 10 40 9c0 18-12 30-30 31zM10 40c8-10 15-17 24-24"/></svg></template>
+
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
